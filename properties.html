@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>العقارات | SOPA Properties</title>
+<meta name="theme-color" content="#0B1F33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-text">SOPA</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="properties.html" class="active">العقارات</a></li>
+      <li><a href="about.html">عن الشركة</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+      <li><a class="btn btn-sm" href="https://wa.me/201557925669" target="_blank" rel="noopener">واتساب</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">العقارات المتاحة</h2>
+
+    <div class="form-grid" style="margin-bottom:1.5rem">
+      <label>المنطقة
+        <select id="fArea">
+          <option value="">الكل</option>
+          <option>المنصورة الجديدة</option>
+          <option>جمصة</option>
+        </select>
+      </label>
+      <label>النوع
+        <select id="fType">
+          <option value="">الكل</option>
+          <option>شقة</option>
+          <option>محل</option>
+          <option>أرض</option>
+        </select>
+      </label>
+      <label>أقصى سعر (مليون)
+        <input id="fMax" type="number" min="0" step="0.1" placeholder="مثلاً 3">
+      </label>
+      <button class="btn btn-outline btn-sm" id="fReset" type="button">إعادة ضبط</button>
+    </div>
+
+    <p class="muted" id="resultCount"></p>
+    <div class="properties-grid" id="propsGrid"></div>
+    <p class="center muted" id="emptyMsg" hidden>مفيش عقارات مطابقة للفلتر ده.</p>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container center">
+    <strong>SOPA Properties</strong>
+    <p class="muted">وضوح في التفاصيل، وتعاقد مكتوب.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+<script src="properties.js"></script>
+</body>
+</html>
