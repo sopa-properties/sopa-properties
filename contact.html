@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اتصل بنا | SOPA Properties</title>
+<meta name="theme-color" content="#0B1F33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-text">SOPA</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="properties.html">العقارات</a></li>
+      <li><a href="about.html">عن الشركة</a></li>
+      <li><a href="contact.html" class="active">اتصل بنا</a></li>
+      <li><a class="btn btn-sm" href="https://wa.me/201557925669" target="_blank" rel="noopener">واتساب</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+<section class="section">
+  <div class="container narrow">
+    <h2 class="section-title">اتصل بنا</h2>
+
+    <div class="ask-card" style="text-align:center">
+      <p>واتساب: <a href="https://wa.me/201557925669" target="_blank" rel="noopener" dir="ltr">+20 155 792 5669</a></p>
+      <p>تليفون: <a href="tel:+201557925669" dir="ltr">+20 155 792 5669</a></p>
+    </div>
+
+    <div class="ask-card" style="margin-top:2rem">
+      <h2>ابعت طلبك</h2>
+      <form id="askForm" class="form-grid">
+        <label>المنطقة
+          <select id="area" required>
+            <option value="">اختار...</option>
+            <option>المنصورة الجديدة</option>
+            <option>جمصة</option>
+          </select>
+        </label>
+        <label>نوع العقار
+          <select id="type" required>
+            <option value="">اختار...</option>
+            <option>شقة</option>
+            <option>محل</option>
+            <option>أرض</option>
+            <option>حاجة تانية</option>
+          </select>
+        </label>
+        <label>الميزانية (اختياري)
+          <input id="budget" type="text" placeholder="مثلاً: من 1 لـ 2 مليون" autocomplete="off">
+        </label>
+        <label>اسمك (اختياري)
+          <input id="name" type="text" placeholder="عشان نعرف نناديك بإيه" autocomplete="name">
+        </label>
+        <a class="btn btn-lg btn-full" id="send" href="https://wa.me/201557925669" target="_blank" rel="noopener">
+          ابعت على واتساب
+        </a>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container center">
+    <strong>SOPA Properties</strong>
+    <p class="muted">وضوح في التفاصيل، وتعاقد مكتوب.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
